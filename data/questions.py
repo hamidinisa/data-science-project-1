@@ -31,7 +31,7 @@ def question_1_query():
 def question_2_query():
     connection = connect_db()
     cursor = connection.cursor()
-    cursor.execute("""select * from orders
+    cursor.execute("""SELECT * FROM orders
     ORDER BY total_amount DESC
     limit 5;""")
     data = cursor.fetchall()
